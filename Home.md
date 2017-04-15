@@ -1,4 +1,4 @@
-This is a totally hacky prototype that I need to make this weekend.
+This is a totally hacky prototype... if possible, let's see if we can hack this together for finals.
 
 **OVERVIEW:**
 
